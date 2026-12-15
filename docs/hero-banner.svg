@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="MovieBox Cloud banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090d" />
+      <stop offset="50%" stop-color="#13131b" />
+      <stop offset="100%" stop-color="#07070a" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="16%" cy="38%" r="44%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="84%" cy="62%" r="44%">
+      <stop offset="0%" stop-color="#cbd5e1" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#cbd5e1" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)" />
+  <rect width="1200" height="300" rx="20" fill="url(#grid)" />
+  <rect width="1200" height="300" rx="20" fill="url(#glowLeft)" />
+  <rect width="1200" height="300" rx="20" fill="url(#glowRight)" />
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="19.25" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5" />
+  <line x1="96" y1="1.5" x2="1104" y2="1.5" stroke="url(#rim)" stroke-width="2" opacity="0.9" />
+
+  
+    <g stroke="#ef4444" fill="none" stroke-width="1.6" opacity="0.55">
+      <circle cx="108" cy="150" r="46" />
+      <circle cx="108" cy="150" r="18" />
+      <circle cx="1092" cy="150" r="46" stroke="#cbd5e1" />
+      <circle cx="1092" cy="150" r="18" stroke="#cbd5e1" />
+      <path d="M 154 150 H 214" />
+      <path d="M 986 150 H 1046" stroke="#cbd5e1" />
+    </g>
+
+  <text x="48" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" letter-spacing="1.6">MOVIEBOX // THEATER</text>
+  <text x="1152" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94a3b8" letter-spacing="1.6">LIVE ON VERCEL</text>
+
+  <rect x="224" y="34" width="752" height="240" rx="20" fill="rgba(20,20,29,0.58)" stroke="rgba(255,255,255,0.16)" />
+  <line x1="256" y1="34.75" x2="944" y2="34.75" stroke="rgba(255,255,255,0.26)" stroke-width="1" />
+
+  <text x="600" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#ef4444" letter-spacing="2.4">HOME THEATER &amp; CLOUD STREAMING PWA</text>
+
+  <text x="600" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="600" fill="#f8fafc" letter-spacing="0.8">MovieBox Cloud</text>
+
+  <text x="600" y="182" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" fill="#cbd5e1">Dual-Mode Local &amp; Serverless Liquid Glass Media Theater on Vercel</text>
+
+  <rect x="350" y="226" width="156" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="#ef4444" stroke-opacity="0.46" />
+  <text x="428" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0">NODE.JS &gt;= 18</text>
+  <rect x="522" y="226" width="156" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="#ef4444" stroke-opacity="0.46" />
+  <text x="600" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0">VERCEL PROXY</text>
+  <rect x="694" y="226" width="156" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="#ef4444" stroke-opacity="0.46" />
+  <text x="772" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#e2e8f0">LIQUID GLASS UI</text>
+</svg>
